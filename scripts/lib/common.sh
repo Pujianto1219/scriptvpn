@@ -3,7 +3,7 @@
 # Project: Autoscript VPN by kcepu877
 # Description: Shared common helpers (colors, validation, IO)
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 # Source this file:  . /usr/local/sbin/lib/common.sh
 # Guard against double-sourcing.

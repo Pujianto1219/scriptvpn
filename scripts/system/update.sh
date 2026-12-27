@@ -4,7 +4,7 @@
 # Description: System, Menu & Core Scripts Updater
 # Developed for Rocky Linux 9 / Enterprise Linux
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 
 set -euo pipefail
@@ -42,7 +42,7 @@ elif [[ -f /etc/xray/version ]]; then
   CURRENT_VER=$(tr -d '[:space:]' < /etc/xray/version)
 fi
 
-REPO_OWNER="kcepu877"
+REPO_OWNER="Pujianto1219"
 REPO_NAME="scriptvpn"
 REPO_BRANCH="${REPO_BRANCH:-main}"
 REPO_TARBALL="https://github.com/${REPO_OWNER}/${REPO_NAME}/archive/refs/heads/${REPO_BRANCH}.tar.gz"

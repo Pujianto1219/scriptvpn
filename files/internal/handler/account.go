@@ -7,11 +7,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kcepu877/scriptvpn/internal/cache"
-	"github.com/kcepu877/scriptvpn/internal/config"
-	"github.com/kcepu877/scriptvpn/internal/model"
-	"github.com/kcepu877/scriptvpn/internal/service"
-	"github.com/kcepu877/scriptvpn/internal/validator"
+	"github.com/Pujianto1219/scriptvpn/internal/cache"
+	"github.com/Pujianto1219/scriptvpn/internal/config"
+	"github.com/Pujianto1219/scriptvpn/internal/model"
+	"github.com/Pujianto1219/scriptvpn/internal/service"
+	"github.com/Pujianto1219/scriptvpn/internal/validator"
 	"github.com/rs/zerolog"
 	"github.com/valyala/fasthttp"
 )

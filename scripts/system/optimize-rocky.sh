@@ -5,7 +5,7 @@
 #              Memory Tuning (Rocky 9-10, RHEL 9-10, AlmaLinux 9-10, Oracle Linux 9-10)
 # Version: 5.6.1
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 set -u
 

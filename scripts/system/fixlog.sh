@@ -3,7 +3,7 @@
 # Project: Autoscript VPN by kcepu877
 # Description: Log maintenance (cap sizes; keep recent data for live telemetry)
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 # Retain recent tail lines in logs used by live session, IP-limit, and
 # app/domain telemetry monitors while preventing unbounded disk/RAM growth.

@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kcepu877/scriptvpn/internal/model"
+	"github.com/Pujianto1219/scriptvpn/internal/model"
 )
 
 // AccountRepository defines the interface for account & quota database operations.

@@ -18,9 +18,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/kcepu877/scriptvpn/internal/config"
-	"github.com/kcepu877/scriptvpn/internal/model"
-	"github.com/kcepu877/scriptvpn/internal/repository"
+	"github.com/Pujianto1219/scriptvpn/internal/config"
+	"github.com/Pujianto1219/scriptvpn/internal/model"
+	"github.com/Pujianto1219/scriptvpn/internal/repository"
 )
 
 const (

@@ -6,7 +6,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kcepu877/scriptvpn/internal/repository"
+	"github.com/Pujianto1219/scriptvpn/internal/repository"
 	"github.com/rs/zerolog"
 )
 

@@ -4,7 +4,7 @@
 # Module: RDNS Client Interactive TUI Menu
 # Author / Credit: github: @kcepu877
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 
 # Load Autoscript common helpers

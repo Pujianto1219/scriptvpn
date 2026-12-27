@@ -111,22 +111,22 @@ All Xray protocols share unified TLS termination on `:443` / `:8443` (ALPN `h2, 
 
 ### 1-Line Installation Command (EL9 & EL10)
 ```bash
-dnf install -y wget curl openssl && curl -fsSL --proto '=https' --tlsv1.2 -o install.sh https://raw.githubusercontent.com/kcepu877/scriptvpn/main/install.sh && chmod +x install.sh && ./install.sh
+dnf install -y wget curl openssl && curl -fsSL --proto '=https' --tlsv1.2 -o install.sh https://raw.githubusercontent.com/Pujianto1219/scriptvpn/main/install.sh && chmod +x install.sh && ./install.sh
 ```
 
 ### 1-Line Installation Command Ubuntu (22.04 / 24.04 LTS) & Debian (11 / 12)
 ```bash
-apt-get update -y && apt-get install -y wget curl openssl ca-certificates && curl -fsSL --proto '=https' --tlsv1.2 -o install.sh https://raw.githubusercontent.com/kcepu877/scriptvpn/main/install.sh && chmod +x install.sh && ./install.sh
+apt-get update -y && apt-get install -y wget curl openssl ca-certificates && curl -fsSL --proto '=https' --tlsv1.2 -o install.sh https://raw.githubusercontent.com/Pujianto1219/scriptvpn/main/install.sh && chmod +x install.sh && ./install.sh
 ```
 
 ### Standalone API Server Install / Upgrade
 ```bash
-curl -fsSL --proto '=https' --tlsv1.2 https://raw.githubusercontent.com/kcepu877/scriptvpn/main/install-api.sh | bash
+curl -fsSL --proto '=https' --tlsv1.2 https://raw.githubusercontent.com/Pujianto1219/scriptvpn/main/install-api.sh | bash
 ```
 
 ### 1-Line Update / Upgrade Command
 ```bash
-curl -fsSL --proto '=https' --tlsv1.2 https://raw.githubusercontent.com/kcepu877/scriptvpn/main/update.sh | bash
+curl -fsSL --proto '=https' --tlsv1.2 https://raw.githubusercontent.com/Pujianto1219/scriptvpn/main/update.sh | bash
 ```
 
 ---

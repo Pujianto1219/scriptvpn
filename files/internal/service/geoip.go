@@ -14,7 +14,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/kcepu877/scriptvpn/internal/model"
+	"github.com/Pujianto1219/scriptvpn/internal/model"
 )
 
 type cachedGeo struct {

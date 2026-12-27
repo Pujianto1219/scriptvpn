@@ -103,7 +103,7 @@ setup_bot() {
 
     if [ ! -f /usr/local/sbin/apisellvpn/server.js ]; then
         echo -e "${blue}📁 Downloading API-TUNNELING package...${neutral}"
-        curl -sL "https://raw.githubusercontent.com/kcepu877/scriptvpn/refs/heads/main/scripts/menu/apisellvpn/server.js" -o /usr/local/sbin/apisellvpn/server.js
+        curl -sL "https://raw.githubusercontent.com/Pujianto1219/scriptvpn/refs/heads/main/scripts/menu/apisellvpn/server.js" -o /usr/local/sbin/apisellvpn/server.js
     else
         echo -e "${green}✅ server.js sudah ada, skip download${neutral}"
     fi

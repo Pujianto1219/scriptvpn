@@ -5,7 +5,7 @@
 # Supported OS: Rocky Linux 9-10, RHEL 9-10, AlmaLinux 9-10, Oracle Linux 9-10
 # Version: 5.6.1
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" 2>/dev/null && pwd || echo "")"
 [[ -f "${SCRIPT_DIR}/scripts/lib/os-helper.sh" ]] && source "${SCRIPT_DIR}/scripts/lib/os-helper.sh"
@@ -351,7 +351,7 @@ mkdir -p /etc/xray/recovery/{ssh,vless,trojan,vmess,noobz}
 print_success "Directories created."
 
 # Copy Menu
-REPO_OWNER="kcepu877"
+REPO_OWNER="Pujianto1219"
 REPO_NAME="scriptvpn"
 REPO_BRANCH="${REPO_BRANCH:-main}"
 REPO_TARBALL="https://github.com/${REPO_OWNER}/${REPO_NAME}/archive/refs/heads/${REPO_BRANCH}.tar.gz"

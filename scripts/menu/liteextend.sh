@@ -3,7 +3,7 @@ set -euo pipefail
 
 # ================= KONFIGURASI =================
 GITHUB_TOKEN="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"
-REPO_OWNER="kcepu877"
+REPO_OWNER="Pujianto1219"
 REPO_NAME="izin"
 FILE_PATH="ip"
 BRANCH="main"

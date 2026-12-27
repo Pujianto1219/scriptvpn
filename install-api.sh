@@ -5,7 +5,7 @@
 # Supported OS: Rocky Linux 9-10, RHEL 9-10, AlmaLinux 9-10, Oracle Linux 9-10
 # Version: 5.6.1
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 
 set -e
@@ -47,7 +47,7 @@ API_DB_PATH="$API_DB_DIR/api.db"
 MAIN_DB_PATH="/etc/xray/xray.db"
 
 # GitHub repo for binary downloads
-GITHUB_REPO="kcepu877/scriptvpn"
+GITHUB_REPO="Pujianto1219/scriptvpn"
 APP_NAME="scriptvpn"
 
 # Install necessary runtime dependencies
@@ -307,7 +307,7 @@ print_info "Installing systemd service..."
 cat >"$SERVICE_FILE" <<'EOF'
 [Unit]
 Description=Autoscript VPN Enterprise API Server (v5.6.1)
-Documentation=https://github.com/kcepu877/scriptvpn
+Documentation=https://github.com/Pujianto1219/scriptvpn
 After=network.target xray.service dropbear.service
 Wants=network-online.target
 StartLimitIntervalSec=0

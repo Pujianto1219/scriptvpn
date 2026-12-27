@@ -4,7 +4,7 @@
 # Description: AutoScript VPN & Tunneling Management System
 # Developed for Rocky Linux 9
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 # System Uninstaller — removes everything install.sh created:
 #   services, binaries, command scripts, libraries, database, configs,

@@ -488,7 +488,7 @@ First public beta. Developed for **Rocky Linux 9**.
   `/etc/xray/backup.pass` (chmod 600); private keys are chmod 600;
   `/etc/xray` is chmod 700.
 - Removed personal names; normalized repository URLs to
-  `github.com/kcepu877/scriptvpn`.
+  `github.com/Pujianto1219/scriptvpn`.
 
 ### Removed
 - Legacy `.txt` account files and `config.json` comment markers.

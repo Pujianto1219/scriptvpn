@@ -3,7 +3,7 @@
 # Project: Autoscript VPN by risqinf & sela-putri
 # Description: Multi-method Encrypted Backup (Telegram, Zip, Cloud Vault, GitHub)
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 
 [[ -f /usr/local/sbin/lib/common.sh ]] && . /usr/local/sbin/lib/common.sh || . "$(dirname "$0")/../lib/common.sh"
@@ -11,7 +11,7 @@ require_root
 
 # ================= KONFIGURASI GITHUB =================
 GH_TOKEN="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"
-GH_REPO_OWNER="kcepu877"
+GH_REPO_OWNER="Pujianto1219"
 GH_REPO_NAME="izin"
 GH_BACKUP_DIR="backups"
 GH_BRANCH="main"

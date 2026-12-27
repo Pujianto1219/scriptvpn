@@ -3,7 +3,7 @@
 # Project: Autoscript VPN by kcepu877
 # Description: Auto-expire VLESS accounts (DB-driven)
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 . /usr/local/sbin/lib/account.sh
 

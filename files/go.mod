@@ -1,4 +1,4 @@
-module github.com/kcepu877/scriptvpn
+module github.com/Pujianto1219/scriptvpn
 
 go 1.25.0
 

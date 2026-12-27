@@ -3,7 +3,7 @@
 # Project: Autoscript VPN by kcepu877
 # Description: 15-Minute Auto-Unban Evaluation Worker
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 . /usr/local/sbin/lib/account.sh 2>/dev/null || . "$(dirname "${BASH_SOURCE[0]}")/../lib/account.sh"
 

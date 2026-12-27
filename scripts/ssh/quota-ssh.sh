@@ -7,7 +7,7 @@
 #                      SSH WebSocket (80,8080,8888,443 via ssh-ws),
 #                      SlowDNS (53,5300 via dnstt), and OpenVPN (1194 TCP/UDP)
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 . /usr/local/sbin/lib/account.sh
 

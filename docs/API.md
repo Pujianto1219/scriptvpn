@@ -3,7 +3,7 @@
 > **Version:** 5.6.1 (Enterprise Production Release — EL9 & EL10)  
 > **Server Engine:** Go FastHTTP Daemon (`api-server`) + Separated SQLite WAL Reader/Writer Pools (Zero CGO)  
 > **Security Standard:** 5-Layer Strict SHA-256 + Canonical HMAC-SHA256 + Mutual Response Signatures  
-> **Repository:** [https://github.com/kcepu877/scriptvpn](https://github.com/kcepu877/scriptvpn)
+> **Repository:** [https://github.com/Pujianto1219/scriptvpn](https://github.com/Pujianto1219/scriptvpn)
 
 ---
 

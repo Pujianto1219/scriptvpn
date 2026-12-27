@@ -7,7 +7,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/kcepu877/scriptvpn/internal/model"
+	"github.com/Pujianto1219/scriptvpn/internal/model"
 )
 
 // Reserved Linux system usernames that must never be created, modified, or deleted as VPN SSH users.

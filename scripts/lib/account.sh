@@ -3,7 +3,7 @@
 # Project: Autoscript VPN by kcepu877
 # Description: High-level account service (DB + Xray config + system user)
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 [[ -n "${__AS_ACCOUNT_LOADED:-}" ]] && return 0
 __AS_ACCOUNT_LOADED=1

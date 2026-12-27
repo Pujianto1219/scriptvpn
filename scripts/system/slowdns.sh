@@ -3,7 +3,7 @@
 # Project: Autoscript VPN by kcepu877
 # Description: SlowDNS (DNSTT) Server Management
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 [[ -f /usr/local/sbin/lib/common.sh ]] && . /usr/local/sbin/lib/common.sh || . "$(dirname "$0")/../lib/common.sh"
 
@@ -114,7 +114,7 @@ slowdns_setup_service() {
 [Unit]
 Description=SlowDNS Tunnel Server (${active_core^^})
 After=network.target dropbear.service
-Documentation=https://github.com/kcepu877/scriptvpn
+Documentation=https://github.com/Pujianto1219/scriptvpn
 StartLimitIntervalSec=0
 
 [Service]
@@ -178,7 +178,7 @@ _slowdns_fetch_verified_archive() {
   local -a sources=(
     "/usr/local/share/scriptvpn/bin/${arc_name}|/usr/local/share/scriptvpn/bin/${sha_name}"
     "https://github.com/kcepu877/scriptvpn/releases/latest/download/${arc_name}|https://github.com/kcepu877/scriptvpn/releases/latest/download/${sha_name}"
-    "https://raw.githubusercontent.com/kcepu877/scriptvpn/main/bin/${arc_name}|https://raw.githubusercontent.com/kcepu877/scriptvpn/main/bin/${sha_name}"
+    "https://raw.githubusercontent.com/Pujianto1219/scriptvpn/main/bin/${arc_name}|https://raw.githubusercontent.com/Pujianto1219/scriptvpn/main/bin/${sha_name}"
   )
 
   local installed=0

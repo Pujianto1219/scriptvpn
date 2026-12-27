@@ -3,7 +3,7 @@
 # Project: Autoscript VPN by kcepu877
 # Description: Polling loop for SSH All-Protocol Quota Enforcement
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 while true; do
   /usr/local/sbin/quota-ssh >/dev/null 2>&1 || true

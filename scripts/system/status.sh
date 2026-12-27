@@ -4,7 +4,7 @@
 # Description: Service status overview + interactive control
 #              (start/stop/restart/enable/disable per service)
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 . /usr/local/sbin/lib/common.sh
 

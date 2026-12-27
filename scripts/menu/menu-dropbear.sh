@@ -5,7 +5,7 @@
 # Supported OS: Rocky Linux 9-10, RHEL 9-10, AlmaLinux 9-10, Oracle Linux 9-10
 # Version: 5.6.1
 # License: Apache License 2.0 (see LICENSE file)
-# Repository: https://github.com/kcepu877/scriptvpn
+# Repository: https://github.com/Pujianto1219/scriptvpn
 # ========================================================
 [[ -f /usr/local/sbin/lib/common.sh ]] && . /usr/local/sbin/lib/common.sh
 
@@ -20,7 +20,7 @@ DROPBEAR_BIN="/usr/sbin/dropbear"
 DROPBEAR_KEY_BIN="/usr/bin/dropbearkey"
 DROPBEAR_CONFIG="/etc/dropbear"
 DROPBEAR_URL="https://matt.ucc.asn.au/dropbear/releases"
-REPO_OWNER="kcepu877"
+REPO_OWNER="Pujianto1219"
 REPO_NAME="scriptvpn"
 
 clear
